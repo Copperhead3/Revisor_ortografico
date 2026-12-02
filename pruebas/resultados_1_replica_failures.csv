@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/v1/revisiones,CatchResponseError('HTTP 429'),1958,2026-12-02T18:36:59Z,2026-12-02T18:37:50Z

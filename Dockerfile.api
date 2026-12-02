@@ -1,0 +1,8 @@
+FROM python:3.13-slim
+WORKDIR /opt/api
+COPY requirements-api.txt .
+RUN pip install --no-cache-dir -r requirements-api.txt
+COPY app/__init__.py app/api.py ./app/
+ENV PYTHONPATH=/opt/api
+EXPOSE 8000
+CMD ["uvicorn", "app.api:crear_app_desde_entorno", "--factory", "--host", "0.0.0.0", "--port", "8000"]
